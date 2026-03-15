@@ -141,5 +141,5 @@ Build a classification model for pass/fail prediction
 
 👨‍💻 Author
 
-Kasak Jha
+Kasak
 B.Tech CSE Student
